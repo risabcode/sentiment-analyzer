@@ -5,3 +5,8 @@ scikit-learn
 joblib
 nltk
 regex
+gunicorn
+python-dotenv
+huggingface-hub
+numpy
+tqdm
